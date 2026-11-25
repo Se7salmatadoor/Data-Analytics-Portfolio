@@ -7,9 +7,7 @@
 
 ---
 
-## 🛠️ Automatically Extracted Technical Skills
-
-This section is automatically updated whenever a new CV is uploaded using Python & GitHub Actions!
+## 🛠️ Technical Skills
 
 * **Data Analysis & Reporting**: KPI Tracking, Performance Monitoring, Data Cleaning & Validation
 * **Power BI Dashboard Development**: Interactive Dashboards, DAX, Power Query
