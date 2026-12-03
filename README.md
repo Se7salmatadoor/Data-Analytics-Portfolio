@@ -19,7 +19,8 @@
 
 ## 💼 Professional Experience
 
-* **Document Controller** at *EDECS* (Dec 2021 - Present)
+* **Document Controller** at *UECC* (Dec 2026 - Present)
+* **Document Controller** at *EDECS* (Dec 2021 - Nov 2026)
   * Managed and controlled project documentation in compliance with QA/QC standards.
   * Maintained accurate document version control and workflow tracking.
   * Prepared Excel trackers and reports to monitor submissions and approvals.
